@@ -1,26 +1,26 @@
 {
-  "versionName": "0.15.34",
-  "versionCode": 107,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.34/muse-canvas.apk",
-  "size": 21686547,
-  "sha256": "1763987d9388317c4fa3b42154171278164d62773b8f88858455f3b897d9f936",
-  "changelog": "v0.15.34 真 WebGL2 液态折射引擎：单 WebGL2 上下文液态镜片（圆角 SDF 高度场 → 边缘向心折射 + 轻微色散 + 镜边高光 + 弹簧按压，静止 0 rAF）；设置 → 主题装扮 → 液态折射引擎 一键 ✨ WebGL2 真折射 / 🛡️ CSS 零闪烁玻璃（localStorage 键 muse-glass-engine 持久化，context 失败/丢失自动回退 CSS）；主胶囊按钮 / 画布顶底浮动坞 / 右侧工具坞 / 激活导航胶囊 / 主题与引擎药丸 / 设置卡片 接入真折射（深/浅双模式同享）；首页去掉重复的「漫剧导演台」「白膜视频」两张入口卡（侧边栏/抽屉保留入口）；☀️ 浅色画布底部坞「发布」渐变按钮文字/图标纯白 #FFFFFF；修 404：安卓下载 → 公开仓库 muse-canvas-releases，Windows 下载 → Worker /api/download/windows。统一签名可直接覆盖安装。",
+  "versionName": "0.15.35",
+  "versionCode": 108,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.35/muse-canvas.apk",
+  "size": 22427803,
+  "sha256": "c9141c83e175b73ec0a5c0fc5624edac2783ae6733b45f1011fb4c03dcea58d2",
+  "changelog": "v0.15.35 技能库 131 个 SKILL.md 全部内置随包（Web / 安卓 / Windows 同包）：点开技能详情直接读本地 ./shuting-skills/{dir}/SKILL.md，彻底修复全部 131 个技能 HTTP 404；仅打包每个技能根目录 SKILL.md（约 1.5 MB，零图片素材零密钥），2 个技能包自动汇总子技能目录，本地缺失才回退线上，失败给友好提示；修技能封面「工具」分类标签与「分类封面」小字重叠（meta 纵排 + hero 横排高优先级，深浅双模式 · 列表卡片与详情弹窗均正常）。统一签名可直接覆盖安装。",
   "android": {
-    "versionName": "0.15.34",
-    "versionCode": 107,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.34/muse-canvas.apk",
-    "size": 21686547,
-    "sha256": "1763987d9388317c4fa3b42154171278164d62773b8f88858455f3b897d9f936"
+    "versionName": "0.15.35",
+    "versionCode": 108,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.35/muse-canvas.apk",
+    "size": 22427803,
+    "sha256": "c9141c83e175b73ec0a5c0fc5624edac2783ae6733b45f1011fb4c03dcea58d2"
   },
   "windows": {
-    "versionName": "0.15.34",
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.34/MuseCanvasWindows-Setup-v0.15.34.exe",
-    "size": 101483384,
-    "sha256": "52a1c76f9ad2d0afc5f0857b7019476dbf9d8b8489dcda150afefc1408231b9d"
+    "versionName": "0.15.35",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.35/MuseCanvasWindows-Setup-v0.15.35.exe",
+    "size": 101994377,
+    "sha256": "71e1368fc916cdc10a0bebf872616b44c1a82b738e25b60ad470716fe283a4f5"
   },
   "web": {
-    "versionName": "0.15.34",
+    "versionName": "0.15.35",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.34-web.1"
+    "worker": "0.15.35-web.1"
   }
 }
