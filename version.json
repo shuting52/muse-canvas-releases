@@ -1,9 +1,26 @@
 {
-  "versionCode": 104,
   "versionName": "0.15.31",
+  "versionCode": 104,
   "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.31/muse-canvas.apk",
   "size": 21638916,
   "sha256": "89755dd7e85af1b61f6de07ad100b6192ceabff36abd9e0d06bc7937425a005c",
   "changelog": "v0.15.31 全局 boli 深色液态玻璃收口（手机抽屉/Agent/提示词库抽屉/参考库/Skill 中心/更新弹窗/toast）+ 无限画布 Liquid Glass（顶部胶囊/右侧竖坞/底部坞/缩放+小地图/⌘ 指令面板、渐变虚线连线去光晕、玻璃节点）+ 首页白膜视频直达卡 + 主题装扮改名 boli + 安卓隐藏发送快捷键 + 客户端下载显示「下载」+ 启动自动迁移 >64KB 内联媒体根治 5MB 上限。统一签名可直接覆盖安装。",
-  "releaseNotes": "v0.15.31：🎨 boli 深色液态玻璃全局收口 + 无限画布 Liquid Glass（三端统一：网页 0.15.31 / 安卓 versionCode 104 / Windows win-v0.15.31）\n\n- 【全局 boli 深色液态玻璃收口】手机侧栏抽屉、Agent 新会话（气泡/输入区/底部按钮）、画布内 画布/资产/提示词库 抽屉、参考库选中胶囊与安全模式开关、画面 toast、更新弹窗、Skill 中心弹窗、画布资产抽屉选择胶囊全部换成深色玻璃 + 高对比文字，不再出现白底浅字 / 深字暗底。\n- 【无限画布 Liquid Glass（按参考图重做）】深蓝黑底 + 柔和 bokeh 彩色光晕 + 清晰点阵；节点玻璃卡片 + 渐变类型徽标（Text / Image / Video）+ 发光渐变端口；连线改为清爽的 绿→青→靛紫渐变虚线（去掉宽幅半透明光晕带）；桌面端新增 顶部胶囊（无限画布 / 我的画布▾ / 生成 / 导出）、可编辑画布名 + 保存状态、右侧竖坞（创作台 / Skill 中心 / 导演台 / 资产库 / 设置）、底部浮动坞（画布 / 节点 / 工具 / Agent / 发布）、左下 缩放+一键整理+适应全部+小地图、右下 指令面板（⌘ 快捷指令 + 节点搜索）、右上 分享 / 通知铃铛 / 头像。\n- 【首页】新增「白膜视频 · 4 大模式」直达卡片（白模转真人 / 动作母版 / 3D 白模运镜预演 / 卡点转场换装），点击直达 /white-model。\n- 【设置 / 主题装扮】两套选项改名为「boli 深色液态玻璃」「boli 极简模式」（不再写纯白底 / 香槟金误导文案）；安卓端隐藏「发送快捷键」卡片；「客户端下载」里安卓行改显示「下载」，点击应用内直下最新安装包（不跳浏览器，走公开更新通道 muse-canvas-releases）。\n- 【根治 5MB「本机存储空间不够了」】启动时自动扫描旧画布，把 >64KB 的内联 data: 图片/视频搬进 IndexedDB（localStorage 只留 idb-media:// 小引用）；每次新建 / 保存画布前再自动迁移一次；撞配额（LOCAL_STORAGE_FULL）时自动迁移后重试一次，旧版升级上来也能正常新建画布。\n- 【次级页对比度】/pose 参考库（分类/风格胶囊、角色卡、搜索框）、/studio 短剧工作室（studio-chip 等）、/turntable 360° 工坊（硬编码深色字）、/skills 131 技能库（卡片 / 筛选胶囊 / 搜索栏 / 标签）全部收口为 boli 深色玻璃；桌面侧栏在 1366×900 短屏下导航收紧，关于作者 / 反馈信息 / 下载 Windows 桌面版 不再重叠裁切。\n- 【保留 v0.15.30 全部功能】白膜视频 4 大模式、Muse 全模型智能路由、25,212 条灵感提示词库、4 层一致性引擎、漫剧导演台、360° 角色工坊等。\n- 【公开更新通道】安卓更新地址 https://raw.githubusercontent.com/shuting52/muse-canvas-releases/main/version.json；统一永久签名 255c9fd4…d96d6，可直接覆盖安装。"
+  "android": {
+    "versionName": "0.15.31",
+    "versionCode": 104,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.31/muse-canvas.apk",
+    "size": 21638916,
+    "sha256": "89755dd7e85af1b61f6de07ad100b6192ceabff36abd9e0d06bc7937425a005c"
+  },
+  "windows": {
+    "versionName": "0.15.31",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.31/MuseCanvasWindows-Setup-v0.15.31.exe",
+    "size": 101458546,
+    "sha256": "aa9983470e8957305ffc3e70bb00b47c99c5294d5930eb840813f5f9508405a7"
+  },
+  "web": {
+    "versionName": "0.15.31",
+    "url": "https://shuting-canvas.pages.dev",
+    "worker": "0.15.31-web.1"
+  }
 }
