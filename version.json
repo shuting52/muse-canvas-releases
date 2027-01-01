@@ -1,26 +1,26 @@
 {
-  "versionName": "0.15.35",
-  "versionCode": 108,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.35/muse-canvas.apk",
-  "size": 22427803,
-  "sha256": "c9141c83e175b73ec0a5c0fc5624edac2783ae6733b45f1011fb4c03dcea58d2",
-  "changelog": "v0.15.35 技能库 131 个 SKILL.md 全部内置随包（Web / 安卓 / Windows 同包）：点开技能详情直接读本地 ./shuting-skills/{dir}/SKILL.md，彻底修复全部 131 个技能 HTTP 404；仅打包每个技能根目录 SKILL.md（约 1.5 MB，零图片素材零密钥），2 个技能包自动汇总子技能目录，本地缺失才回退线上，失败给友好提示；修技能封面「工具」分类标签与「分类封面」小字重叠（meta 纵排 + hero 横排高优先级，深浅双模式 · 列表卡片与详情弹窗均正常）。统一签名可直接覆盖安装。",
+  "versionName": "0.15.36",
+  "versionCode": 109,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.36/muse-canvas.apk",
+  "size": 22874110,
+  "sha256": "a98673bb9005e3d4cb2d3fd245a6b2862e7f9c990ede8a7cc189236f474be3bc",
+  "changelog": "v0.15.36 白膜视频 6 张起手卡全面去作者信息（通用眉标「白膜起手模板」，不再出现任何第三方创作者姓名/账号/链接）；每张配一条原创 3D 白模样片（绿幕哑光素模 · 单人米白 / 双人左红右白 · 6s 无缝循环 WebM，离线即播）；灵感提示词库新增独立「白膜视频」分类（6 套，首页中间不再散落起手卡；/white-model 点套用自动填好 @视频1）；修复深色画布 WebGL2 遮挡（顶栏居中紧凑胶囊，右上角分享/通知/头像/Agent/更多、右侧竖坞、空状态卡片、缩放与小地图全部恢复）；深色画布 boli · Liquid Glass UI 精确 token（粉紫橙光晕 + 34px 点阵 + 玻璃渐变 + 绿→蓝→紫强调渐变 + 3.5px 绿→紫发光连线）。统一签名可直接覆盖安装。",
   "android": {
-    "versionName": "0.15.35",
-    "versionCode": 108,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.35/muse-canvas.apk",
-    "size": 22427803,
-    "sha256": "c9141c83e175b73ec0a5c0fc5624edac2783ae6733b45f1011fb4c03dcea58d2"
+    "versionName": "0.15.36",
+    "versionCode": 109,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.36/muse-canvas.apk",
+    "size": 22874110,
+    "sha256": "a98673bb9005e3d4cb2d3fd245a6b2862e7f9c990ede8a7cc189236f474be3bc"
   },
   "windows": {
-    "versionName": "0.15.35",
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.35/MuseCanvasWindows-Setup-v0.15.35.exe",
-    "size": 101994377,
-    "sha256": "71e1368fc916cdc10a0bebf872616b44c1a82b738e25b60ad470716fe283a4f5"
+    "versionName": "0.15.36",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.36/MuseCanvasWindows-Setup-v0.15.36.exe",
+    "size": 102426188,
+    "sha256": "be8ad9254a2931b138b0e9c55e22224e44d61fa2e5842134a7becca39f143f3d"
   },
   "web": {
-    "versionName": "0.15.35",
+    "versionName": "0.15.36",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.35-web.1"
+    "worker": "0.15.36-web.1"
   }
 }
