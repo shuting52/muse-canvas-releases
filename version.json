@@ -1,25 +1,24 @@
 {
   "versionName": "0.15.30",
   "versionCode": 103,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.30/muse-canvas.apk",
-  "size": 21630095,
-  "sha256": "ff5381037b222e596336234696cabfb70c03ae10f88ef3aaf97aa76784ab2ae5",
-  "changelog": "v0.15.30 全新深色 boli 液态玻璃主题：深蓝黑底+点阵+彩色光晕，全部界面液态玻璃，绿→蓝→靛紫渐变强调色；修复白底浅字/深字暗底对比度，三端统一。统一签名可直接覆盖安装。",
+  "apkUrl": "",
+  "size": 0,
+  "sha256": "",
+  "changelog": "v0.15.30 全新深色 boli 液态玻璃主题：深蓝黑底+点阵+彩色光晕，全部界面液态玻璃，绿→蓝→靛紫渐变强调色，三端统一。功能与数据不变。",
   "android": {
     "versionName": "0.15.30",
     "versionCode": 103,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.30/muse-canvas.apk",
-    "size": 21630095,
-    "sha256": "ff5381037b222e596336234696cabfb70c03ae10f88ef3aaf97aa76784ab2ae5"
+    "downloadUrl": "",
+    "status": "待补：安卓独立版签名配置未就绪，新 APK 尚未发布"
   },
   "windows": {
     "versionName": "0.15.30",
     "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.30/MuseCanvasWindows-Setup-v0.15.30.exe",
-    "size": 101447929,
-    "sha256": "1a308afa0c1bd051063f06b7c2393e38e5ed7c94b264f26f5a04c7b7e1aa8c3f"
+    "size": 101444836,
+    "sha256": "80eb890ec1154e82d0593b9fb84f4ffd7b10a7cfcfd345f111bbd1ee501ddf95"
   },
   "web": {
     "versionName": "0.15.30",
-    "status": "已上线 https://shuting-canvas.pages.dev （Worker 0.15.30-web.1）"
+    "status": "待补：wangye 线上站尚未部署新版"
   }
 }
