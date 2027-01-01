@@ -1,26 +1,26 @@
 {
-  "versionName": "0.15.31",
-  "versionCode": 104,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.31/muse-canvas.apk",
-  "size": 21638916,
-  "sha256": "89755dd7e85af1b61f6de07ad100b6192ceabff36abd9e0d06bc7937425a005c",
-  "changelog": "v0.15.31 全局 boli 深色液态玻璃收口（手机抽屉/Agent/提示词库抽屉/参考库/Skill 中心/更新弹窗/toast）+ 无限画布 Liquid Glass（顶部胶囊/右侧竖坞/底部坞/缩放+小地图/⌘ 指令面板、渐变虚线连线去光晕、玻璃节点）+ 首页白膜视频直达卡 + 主题装扮改名 boli + 安卓隐藏发送快捷键 + 客户端下载显示「下载」+ 启动自动迁移 >64KB 内联媒体根治 5MB 上限。统一签名可直接覆盖安装。",
+  "versionName": "0.15.32",
+  "versionCode": 105,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.32/muse-canvas.apk",
+  "size": 21655132,
+  "sha256": "d4a4805360ca0d36460ae61d8737071a42c89d0cf63906993e57fe48cd5c5896",
+  "changelog": "v0.15.32 白膜视频内置 6 套原创 3D 白模样片（转身亮相 / 低角度环绕 / 卡点走位 / 急拉揭示 / 双人错位 / 挥手定格）+ 39 条抖音白膜灵感索引（卡点转场 / 舞蹈手势 / 剧情场景筛选，只留原视频链接 + 时长 / 卡点 / @图片 槽位数，套用原创模板一键预填 ④）+ 套用样片自动录 WebM 当 @视频1 + 原创五段式提示词 + 参考我的视频自动测时长（Ceil Rule）+ boli 白底漏网收口（Muse 多账号池 / API 供应商 / 连接与后端 / 更换卡密 / 画布节点编辑底栏全部深色液态玻璃高对比）。统一签名可直接覆盖安装。",
   "android": {
-    "versionName": "0.15.31",
-    "versionCode": 104,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.31/muse-canvas.apk",
-    "size": 21638916,
-    "sha256": "89755dd7e85af1b61f6de07ad100b6192ceabff36abd9e0d06bc7937425a005c"
+    "versionName": "0.15.32",
+    "versionCode": 105,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.32/muse-canvas.apk",
+    "size": 21655132,
+    "sha256": "d4a4805360ca0d36460ae61d8737071a42c89d0cf63906993e57fe48cd5c5896"
   },
   "windows": {
-    "versionName": "0.15.31",
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.31/MuseCanvasWindows-Setup-v0.15.31.exe",
-    "size": 101458546,
-    "sha256": "aa9983470e8957305ffc3e70bb00b47c99c5294d5930eb840813f5f9508405a7"
+    "versionName": "0.15.32",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.32/MuseCanvasWindows-Setup-v0.15.32.exe",
+    "size": 101476401,
+    "sha256": "69a096ef32af53d76d18a5ee9c7682ac8365723856eb5c4e9d59bb96e2afdd5a"
   },
   "web": {
-    "versionName": "0.15.31",
+    "versionName": "0.15.32",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.31-web.1"
+    "worker": "0.15.32-web.1"
   }
 }
