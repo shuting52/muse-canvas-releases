@@ -1,0 +1,24 @@
+{
+  "versionName": "0.15.30",
+  "versionCode": 103,
+  "apkUrl": "",
+  "size": 0,
+  "sha256": "",
+  "changelog": "v0.15.30 全新深色 boli 液态玻璃主题：深蓝黑底+点阵+彩色光晕，全部界面液态玻璃，绿→蓝→靛紫渐变强调色，三端统一。功能与数据不变。",
+  "android": {
+    "versionName": "0.15.30",
+    "versionCode": 103,
+    "downloadUrl": "",
+    "status": "待补：安卓独立版签名配置未就绪，新 APK 尚未发布"
+  },
+  "windows": {
+    "versionName": "0.15.30",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.30/MuseCanvasWindows-Setup-v0.15.30.exe",
+    "size": 101444836,
+    "sha256": "d3487c45e88233d45daad223edf82009e9f1b4783a6603b2b36c405a3d96a887"
+  },
+  "web": {
+    "versionName": "0.15.30",
+    "status": "待补：wangye 线上站尚未部署新版"
+  }
+}
