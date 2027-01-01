@@ -1,26 +1,26 @@
 {
-  "versionName": "0.15.33",
-  "versionCode": 106,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.33/muse-canvas.apk",
-  "size": 21679048,
-  "sha256": "02117b6ead01958db308ca6c2732009a2e4a1085d8890cd952bbb980667445ad",
-  "changelog": "v0.15.33 真正的深/浅双模式：设置 → 主题装扮 一键切换 🌙 深色模式 / ☀️ 浅色模式（浅色同为 boli 液态玻璃：珍珠白 #F4F7FC + 细点阵 + 马卡龙光晕 + 白色磨砂玻璃卡片 + 深蓝灰字 #0F172A/#475569，保留绿→蓝→靛紫渐变与彩色虚线）；白膜视频极简一屏重写（上传 @视频1 → @图片1 角色图 → 画幅含 3:4 + 时长 → 可编辑提示词 → 一键生成 Muse Video 2）；6 条白膜起手模板（新年倒计时手势舞 / 叮玲玲展臂上举侧身摆胯独舞 / 肩前握拳张掌摆臂独舞 / 开胯深蹲举臂双人齐舞 / 背身举臂侧身摆手独舞 / 展臂侧举抬膝独舞，首页灵感提示词库置顶卡 + /white-model 一键填入）；API 供应商新增 XevoPay (api.xevopay.ru) 预设（仅域名，Key 只在本地填）；深浅双模式对比度全域收口（首页 / 画布 / 白膜 / 设置 / 多账号池 / API 供应商 / 连接与后端 / 姿势 / Skill 中心 / 工作室 0 低对比）。统一签名可直接覆盖安装。",
+  "versionName": "0.15.34",
+  "versionCode": 107,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.34/muse-canvas.apk",
+  "size": 21686547,
+  "sha256": "1763987d9388317c4fa3b42154171278164d62773b8f88858455f3b897d9f936",
+  "changelog": "v0.15.34 真 WebGL2 液态折射引擎：单 WebGL2 上下文液态镜片（圆角 SDF 高度场 → 边缘向心折射 + 轻微色散 + 镜边高光 + 弹簧按压，静止 0 rAF）；设置 → 主题装扮 → 液态折射引擎 一键 ✨ WebGL2 真折射 / 🛡️ CSS 零闪烁玻璃（localStorage 键 muse-glass-engine 持久化，context 失败/丢失自动回退 CSS）；主胶囊按钮 / 画布顶底浮动坞 / 右侧工具坞 / 激活导航胶囊 / 主题与引擎药丸 / 设置卡片 接入真折射（深/浅双模式同享）；首页去掉重复的「漫剧导演台」「白膜视频」两张入口卡（侧边栏/抽屉保留入口）；☀️ 浅色画布底部坞「发布」渐变按钮文字/图标纯白 #FFFFFF；修 404：安卓下载 → 公开仓库 muse-canvas-releases，Windows 下载 → Worker /api/download/windows。统一签名可直接覆盖安装。",
   "android": {
-    "versionName": "0.15.33",
-    "versionCode": 106,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.33/muse-canvas.apk",
-    "size": 21679048,
-    "sha256": "02117b6ead01958db308ca6c2732009a2e4a1085d8890cd952bbb980667445ad"
+    "versionName": "0.15.34",
+    "versionCode": 107,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.34/muse-canvas.apk",
+    "size": 21686547,
+    "sha256": "1763987d9388317c4fa3b42154171278164d62773b8f88858455f3b897d9f936"
   },
   "windows": {
-    "versionName": "0.15.33",
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.33/MuseCanvasWindows-Setup-v0.15.33.exe",
-    "size": 101479453,
-    "sha256": "38c7dbefb308d879159300bfbed7d7720000a0238da637fcaf0b2c2a3935256a"
+    "versionName": "0.15.34",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.34/MuseCanvasWindows-Setup-v0.15.34.exe",
+    "size": 101483384,
+    "sha256": "52a1c76f9ad2d0afc5f0857b7019476dbf9d8b8489dcda150afefc1408231b9d"
   },
   "web": {
-    "versionName": "0.15.33",
+    "versionName": "0.15.34",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.33-web.1"
+    "worker": "0.15.34-web.1"
   }
 }
