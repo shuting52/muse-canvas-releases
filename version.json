@@ -1,20 +1,20 @@
 {
-  "versionName": "0.15.40",
-  "versionCode": 113,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.40/muse-canvas.apk",
-  "size": 22456326,
-  "sha256": "e4d5a81e2d1ba3c4b6dec94822f276795053b4d8303d6b78a6c01bd4a8056eae",
+  "versionName": "0.15.42",
+  "versionCode": 115,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.42/muse-canvas.apk",
+  "size": 22483646,
+  "sha256": "84c23862e4df2d3a40a182152d613389b6bf4b2fcc949a16e7c96c1e2b65e350",
   "changelog": [
-    "v0.15.40 姿势 / 合成台（/pose）独立页全屏铺满：640–1023px 紧凑 / 平板宽度（含安卓 980px 布局）不再被 460px 窄抽屉挤在左侧留 60% 空白 —— 100% 宽度 + 响应式 5–6 列卡片网格（画布内「参考库」抽屉仍保持窄宽）；",
-    "修复「指令面板」点开就被放大裁掉（安卓 WebView）：触屏 / 手机 / 安卓紧凑不再自动聚焦输入框（仅桌面自动聚焦，触屏主动点搜索框才聚焦）+ 16px 输入字号防输入放大 + fixed 全屏居中 560px 面板 + 右侧常驻 × 关闭（点背景 / Esc 也能关）；关闭后焦点与滚动偏移归零，画布不再残留放大偏移；",
-    "画布底栏 ≤1023px 紧凑布局瘦身：收起态时间轴只留「剪辑台 · 纯净无字 · 展开」，左 剪辑台 / 中 底部坞 / 右 指令面板 三件套 0 重叠。三端统一 v0.15.40，统一签名可直接覆盖安装。"
+    "v0.15.42 侧边栏新增固定入口「84项工具箱」：图像与创作26/电商创作4/空间设计10/游戏27/图形与纹理17，分类+搜索，产物一键放入画布建节点连线；真可用29/简化52/桌面专属3如实标注。",
+    "v0.15.42 底部导航10款样式可选（默认伸缩标签，底栏旁样式钮切换）+ 去水印工作台双入口，解析后自动建原画/提示词/参考图三节点连线。",
+    "三端统一 v0.15.42（安卓 versionCode 115），统一签名可直接覆盖安装，功能与数据不变。"
   ],
   "android": {
-    "versionName": "0.15.40",
-    "versionCode": 113,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.40/muse-canvas.apk",
-    "size": 22456326,
-    "sha256": "e4d5a81e2d1ba3c4b6dec94822f276795053b4d8303d6b78a6c01bd4a8056eae"
+    "versionName": "0.15.42",
+    "versionCode": 115,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.42/muse-canvas.apk",
+    "size": 22483646,
+    "sha256": "84c23862e4df2d3a40a182152d613389b6bf4b2fcc949a16e7c96c1e2b65e350"
   },
   "windows": {
     "versionName": "0.15.42",
