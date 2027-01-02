@@ -17,10 +17,10 @@
     "sha256": "73602dca03ddcb86200c6c339d5071427748088062a1cdd9cf084d8be0b39d64"
   },
   "windows": {
-    "versionName": "0.15.45",
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.45/MuseCanvasWindows-Setup-v0.15.45.exe",
-    "size": 102034351,
-    "sha256": "26879a7e0af8d3d1abf814329bf1f5d003b27ff6b39fab888b6ea713aab4344d"
+    "versionName": "0.15.47",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.47/MuseCanvasWindows-Setup-v0.15.47.exe",
+    "size": 102034902,
+    "sha256": "86f9d4b0e8367b39e5e018302b5b70147e6b318c7ca13ab2f60aee327b475a27"
   },
   "web": {
     "versionName": "0.15.46",
