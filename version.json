@@ -1,20 +1,20 @@
 {
-  "versionName": "0.15.48",
-  "versionCode": 121,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.48/muse-canvas.apk",
-  "size": 22507331,
-  "sha256": "6cb49eafab286e3bdcb6060eec86dcce8ff358909027a1d0ee6757308b1153a6",
+  "versionName": "0.15.49",
+  "versionCode": 122,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.49/muse-canvas.apk",
+  "size": 22508065,
+  "sha256": "30dcdbdeecd9c50f631d780efca508f7b745099dd2cc6fbf9da5e149aaca8f84",
   "changelog": [
-    "v0.15.48 画布命名泳道 + 1-tap「按泳道一键排布」+ 画布四视图（画布 / 列表 / 网格 / 剪辑）+ 多版本时间线 + 可折叠成品小窗 + 连线 3 态。",
-    "节点批注交给 Agent 只改这一镜 + 视频升清晰度（720P–4K）+ 侧栏资产库 /assets + Agent 多会话线程 + 131 技能库 6 个场景标签 + 新中式宣纸主题双模式。",
-    "三端统一 v0.15.48（安卓 versionCode 121 / Windows v0.15.48 / 网页版 0.15.48）；统一签名可直接覆盖安装，功能与数据不变。"
+    "v0.15.49 加速安卓更新下载：Worker 新增 /api/download/android（Cloudflare 边缘代理 + Range/206 分段透传），安卓更新器优先走加速线路并 4 线程并行分块下载、失败自动回落 GitHub 直连，弹窗实时显示下载速度与线路标签（加速线路 / 备用直连）。",
+    "启动与切回自动弹更新（冷启动失败 4 秒重试 / 切回前台 60 秒重检 / 稍后再说同版本 5 分钟冷却）；移除画布底部悬浮胶囊功能栏；修复宣纸浅色 131 技能库搜索框；修复卡密「验证并激活本机」置灰（证书指纹 255c9fd4…d96d6）。",
+    "三端统一 v0.15.49（网页版 0.15.49 / 安卓 versionCode 122 / Windows win-v0.15.49）；统一签名可直接覆盖安装。"
   ],
   "android": {
-    "versionName": "0.15.48",
-    "versionCode": 121,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.48/muse-canvas.apk",
-    "size": 22507331,
-    "sha256": "6cb49eafab286e3bdcb6060eec86dcce8ff358909027a1d0ee6757308b1153a6"
+    "versionName": "0.15.49",
+    "versionCode": 122,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.49/muse-canvas.apk",
+    "size": 22508065,
+    "sha256": "30dcdbdeecd9c50f631d780efca508f7b745099dd2cc6fbf9da5e149aaca8f84"
   },
   "windows": {
     "versionName": "0.15.49",
@@ -23,8 +23,8 @@
     "sha256": "7008b39bd03948d474148a093434a3d9371a459fec2e668f94163dc9554accf4"
   },
   "web": {
-    "versionName": "0.15.48",
+    "versionName": "0.15.49",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.48-web.1"
+    "worker": "0.15.49-web.1"
   }
 }
