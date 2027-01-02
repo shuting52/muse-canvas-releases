@@ -1,30 +1,30 @@
 {
-    "versionName": "0.15.45",
-    "versionCode": 118,
-    "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.45/muse-canvas.apk",
+  "versionName": "0.15.46",
+  "versionCode": 119,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.46/muse-canvas.apk",
+  "size": 22471358,
+  "sha256": "84cfa7d2119a05dc643cb4ec97f9b0669c5bb4a720f02a7a3f2631ad00b2663e",
+  "changelog": [
+    "v0.15.46 移除登录横幅与Agent面板背景、安卓禁用自动放大、去水印解析修复。",
+    "移除登录横幅与Agent面板背景；安卓禁用页面自动放大；去水印解析修复，功能与数据不变。",
+    "三端统一 v0.15.46（安卓 versionCode 119），统一签名可直接覆盖安装，功能与数据不变。"
+  ],
+  "android": {
+    "versionName": "0.15.46",
+    "versionCode": 119,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.46/muse-canvas.apk",
     "size": 22471358,
-    "sha256": "3dfd0a50b5efdb4701835a75b3852dfa82687ac8740854adf7018444334fa6cc",
-    "changelog": [
-      "v0.15.45 侧边栏新增固定入口「84项工具箱」：图像与创作26/电商创作4/空间设计10/游戏27/图形与纹理17，分类+搜索，产物一键放入画布建节点连线；真可用29/简化52/桌面专属3如实标注。",
-      "v0.15.45 底部导航10款样式可选（默认伸缩标签，底栏旁样式钮切换）+ 去水印工作台双入口，解析后自动建原画/提示词/参考图三节点连线。",
-      "三端统一 v0.15.45（安卓 versionCode 118），统一签名可直接覆盖安装，功能与数据不变。"
-    ],
-    "android": {
-      "versionName": "0.15.45",
-      "versionCode": 118,
-      "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.45/muse-canvas.apk",
-      "size": 22471358,
-      "sha256": "3dfd0a50b5efdb4701835a75b3852dfa82687ac8740854adf7018444334fa6cc"
-    },
-    "windows": {
-      "versionName": "0.15.45",
-      "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.45/MuseCanvasWindows-Setup-v0.15.45.exe",
-      "size": 102034351,
-      "sha256": "26879a7e0af8d3d1abf814329bf1f5d003b27ff6b39fab888b6ea713aab4344d"
-    },
-    "web": {
-      "versionName": "0.15.45",
-      "url": "https://shuting-canvas.pages.dev",
-      "worker": "0.15.45-web.1"
-    }
+    "sha256": "84cfa7d2119a05dc643cb4ec97f9b0669c5bb4a720f02a7a3f2631ad00b2663e"
+  },
+  "windows": {
+    "versionName": "0.15.45",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.45/MuseCanvasWindows-Setup-v0.15.45.exe",
+    "size": 102034351,
+    "sha256": "26879a7e0af8d3d1abf814329bf1f5d003b27ff6b39fab888b6ea713aab4344d"
+  },
+  "web": {
+    "versionName": "0.15.45",
+    "url": "https://shuting-canvas.pages.dev",
+    "worker": "0.15.45-web.1"
+  }
 }
