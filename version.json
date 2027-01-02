@@ -23,8 +23,8 @@
     "sha256": "86f9d4b0e8367b39e5e018302b5b70147e6b318c7ca13ab2f60aee327b475a27"
   },
   "web": {
-    "versionName": "0.15.46",
+    "versionName": "0.15.47",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.46-web.1"
+    "worker": "0.15.47-web.1"
   }
 }
