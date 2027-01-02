@@ -1,20 +1,20 @@
 {
-  "versionName": "0.15.42",
-  "versionCode": 115,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.42/muse-canvas.apk",
+  "versionName": "0.15.43",
+  "versionCode": 116,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.43/muse-canvas.apk",
   "size": 22483646,
-  "sha256": "84c23862e4df2d3a40a182152d613389b6bf4b2fcc949a16e7c96c1e2b65e350",
+  "sha256": "72d0d0d7a4642458f9c22c07332cb4602673ca5321d441206956ca0f4ff09c49",
   "changelog": [
-    "v0.15.42 侧边栏新增固定入口「84项工具箱」：图像与创作26/电商创作4/空间设计10/游戏27/图形与纹理17，分类+搜索，产物一键放入画布建节点连线；真可用29/简化52/桌面专属3如实标注。",
-    "v0.15.42 底部导航10款样式可选（默认伸缩标签，底栏旁样式钮切换）+ 去水印工作台双入口，解析后自动建原画/提示词/参考图三节点连线。",
-    "三端统一 v0.15.42（安卓 versionCode 115），统一签名可直接覆盖安装，功能与数据不变。"
+    "v0.15.43 侧边栏新增固定入口「84项工具箱」：图像与创作26/电商创作4/空间设计10/游戏27/图形与纹理17，分类+搜索，产物一键放入画布建节点连线；真可用29/简化52/桌面专属3如实标注。",
+    "v0.15.43 底部导航10款样式可选（默认伸缩标签，底栏旁样式钮切换）+ 去水印工作台双入口，解析后自动建原画/提示词/参考图三节点连线。",
+    "三端统一 v0.15.43（安卓 versionCode 116），统一签名可直接覆盖安装，功能与数据不变。"
   ],
   "android": {
-    "versionName": "0.15.42",
-    "versionCode": 115,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.42/muse-canvas.apk",
+    "versionName": "0.15.43",
+    "versionCode": 116,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.43/muse-canvas.apk",
     "size": 22483646,
-    "sha256": "84c23862e4df2d3a40a182152d613389b6bf4b2fcc949a16e7c96c1e2b65e350"
+    "sha256": "72d0d0d7a4642458f9c22c07332cb4602673ca5321d441206956ca0f4ff09c49"
   },
   "windows": {
     "versionName": "0.15.42",
