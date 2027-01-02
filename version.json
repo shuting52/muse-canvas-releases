@@ -1,30 +1,30 @@
 {
-  "versionName": "0.15.38",
-  "versionCode": 111,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.38/muse-canvas.apk",
-  "size": 22432477,
-  "sha256": "8877e885ad7b3f0727e826666d49325ae8d2ce9fdef7d6710a84a9f17d93089d",
+  "versionName": "0.15.39",
+  "versionCode": 112,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.39/muse-canvas.apk",
+  "size": 22437591,
+  "sha256": "91b0605d28da952da6e2723d70547fa0a9e30c850757888861898581429f2553",
   "changelog": [
-    "v0.15.38 移除「灵感提示词库 → 白膜视频」与 /white-model 全部 9 套内置假白模视频 / 海报（0 个 white-model-demos 文件，APK 更小）；保留 9 套干净无作者结构化提示词模板，套用只填提示词 / 画幅 / 时长，@视频1 由用户上传自己的真实白模视频；",
-    "修复手机端灵感提示词库分类栏四角裁切：圆角矩形 18px（不再 999px 巨型椭圆）+ padding 10px 12px + gap 8px + 自动换行，深浅双模式完整显示「全部 25,212」「写作分析 251」「混音器」；",
-    "修复带参考图生成 HTTP 500「image format is not accepted here」：参考图发送前统一规范化（magic-byte 校验 + MIME 对齐，WebP / AVIF / HEIC / GIF / BMP / SVG / 错标 MIME 转标准 JPEG 0.92 或 PNG 并匹配 .jpg / .png 后缀）。三端统一 v0.15.38，统一签名可直接覆盖安装。"
+    "v0.15.39 安卓端紧凑桌面密度布局：APK 内置页按 980px 布局宽度渲染并缩放适配手机（与桌面网页版同款）—— 顶栏一行、跑马灯一行、一句话创作单行工具条 + 单行快捷芯片、最近项目 3 列、灵感提示词库 3 列竖版卡片；",
+    "灵感提示词库分类标签条在紧凑 / 平板宽度（640–1023px）改单行横向滚动：圆角矩形 18px + padding 10px 12px + gap 8px，不再多行堆叠、0 裁切；网页版手机 390px 保持自动换行、桌面 1366px 保持单行；",
+    "安卓 APK 全程沿用 980px 布局（设置单栏居中 / 画布 / 抽屉 / 弹窗同样缩放适配），可双指缩放查看；网页版手机与桌面布局不受影响。三端统一 v0.15.39，统一签名可直接覆盖安装。"
   ],
   "android": {
-    "versionName": "0.15.38",
-    "versionCode": 111,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.38/muse-canvas.apk",
-    "size": 22432477,
-    "sha256": "8877e885ad7b3f0727e826666d49325ae8d2ce9fdef7d6710a84a9f17d93089d"
+    "versionName": "0.15.39",
+    "versionCode": 112,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.39/muse-canvas.apk",
+    "size": 22437591,
+    "sha256": "91b0605d28da952da6e2723d70547fa0a9e30c850757888861898581429f2553"
   },
   "windows": {
-    "versionName": "0.15.38",
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.38/MuseCanvasWindows-Setup-v0.15.38.exe",
-    "size": 101997162,
-    "sha256": "2fe6f1e91602516ca349d0ee636c0c9a79fb23cf39acedf280d8db80ee6b50d1"
+    "versionName": "0.15.39",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.39/MuseCanvasWindows-Setup-v0.15.39.exe",
+    "size": 102002227,
+    "sha256": "75e8ca54cb85a8a5644384913b23c7826da29a4fda2527f7394f0cc49131116b"
   },
   "web": {
-    "versionName": "0.15.38",
+    "versionName": "0.15.39",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.38-web.1"
+    "worker": "0.15.39-web.1"
   }
 }
