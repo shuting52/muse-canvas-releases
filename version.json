@@ -19,8 +19,8 @@
   "windows": {
     "versionName": "0.15.49",
     "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.49/MuseCanvasWindows-Setup-v0.15.49.exe",
-    "size": 102052347,
-    "sha256": "7008b39bd03948d474148a093434a3d9371a459fec2e668f94163dc9554accf4"
+    "size": 102052346,
+    "sha256": "019f5855af33c365ef404517dfcef2836be6e0dce15c15af6591c824ce6e6f08"
   },
   "web": {
     "versionName": "0.15.49",
