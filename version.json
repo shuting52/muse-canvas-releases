@@ -1,30 +1,30 @@
 {
-  "versionName": "0.15.37",
-  "versionCode": 110,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.37/muse-canvas.apk",
-  "size": 23108462,
-  "sha256": "db02460ebbd3d1a746751de1f718551c910bd72c46f1a29e2bdd9bc2e333e898",
+  "versionName": "0.15.38",
+  "versionCode": 111,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.38/muse-canvas.apk",
+  "size": 22432477,
+  "sha256": "8877e885ad7b3f0727e826666d49325ae8d2ce9fdef7d6710a84a9f17d93089d",
   "changelog": [
-    "v0.15.37 灵感提示词库「白膜视频」分类扩到 9 套原创无作者白膜起手模板：新增 3 套（丝滑魔幻运镜白模（单人白模）9:16 · 15s / 新年手势舞 + 古装变装（单人白模）9:16 · 18s / 拉丁舞单人白模（单人白模）9:16 · 16s），全部原创结构化提示词 + 0 第三方创作者姓名 / 账号 / 链接；",
-    "3 套新模板各配一条原创 6s 绿幕哑光素模样片 WebM + 海报（弧线环绕推拉运镜 / 3→2→1 手势舞 → 袖面遮挡 wipe 变装古装红裙「福」 / 拉丁摆胯急停 360° 转身 + 飘逸红裙宽袖），点「套用并填入白膜视频」自动填好 @视频1；",
-    "「白膜视频」分类标签徽标动态显示 9，「白膜起手模板 · 9 套」，/white-model 同步 9 个快捷模板，新样片 Web / 安卓 / Windows 离线即播。三端统一 v0.15.37，统一签名可直接覆盖安装。"
+    "v0.15.38 移除「灵感提示词库 → 白膜视频」与 /white-model 全部 9 套内置假白模视频 / 海报（0 个 white-model-demos 文件，APK 更小）；保留 9 套干净无作者结构化提示词模板，套用只填提示词 / 画幅 / 时长，@视频1 由用户上传自己的真实白模视频；",
+    "修复手机端灵感提示词库分类栏四角裁切：圆角矩形 18px（不再 999px 巨型椭圆）+ padding 10px 12px + gap 8px + 自动换行，深浅双模式完整显示「全部 25,212」「写作分析 251」「混音器」；",
+    "修复带参考图生成 HTTP 500「image format is not accepted here」：参考图发送前统一规范化（magic-byte 校验 + MIME 对齐，WebP / AVIF / HEIC / GIF / BMP / SVG / 错标 MIME 转标准 JPEG 0.92 或 PNG 并匹配 .jpg / .png 后缀）。三端统一 v0.15.38，统一签名可直接覆盖安装。"
   ],
   "android": {
-    "versionName": "0.15.37",
-    "versionCode": 110,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.37/muse-canvas.apk",
-    "size": 23108462,
-    "sha256": "db02460ebbd3d1a746751de1f718551c910bd72c46f1a29e2bdd9bc2e333e898"
+    "versionName": "0.15.38",
+    "versionCode": 111,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.38/muse-canvas.apk",
+    "size": 22432477,
+    "sha256": "8877e885ad7b3f0727e826666d49325ae8d2ce9fdef7d6710a84a9f17d93089d"
   },
   "windows": {
-    "versionName": "0.15.37",
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.37/MuseCanvasWindows-Setup-v0.15.37.exe",
-    "size": 102647312,
-    "sha256": "863b04a4186318eb6828137397bc9cbcd813acbd3988b0f3aab15ed1dcd4aa99"
+    "versionName": "0.15.38",
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.38/MuseCanvasWindows-Setup-v0.15.38.exe",
+    "size": 101997162,
+    "sha256": "2fe6f1e91602516ca349d0ee636c0c9a79fb23cf39acedf280d8db80ee6b50d1"
   },
   "web": {
-    "versionName": "0.15.37",
+    "versionName": "0.15.38",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.37-web.1"
+    "worker": "0.15.38-web.1"
   }
 }
