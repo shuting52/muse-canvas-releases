@@ -1,20 +1,20 @@
 {
-  "versionName": "0.15.47",
-  "versionCode": 120,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.47/muse-canvas.apk",
-  "size": 22471358,
-  "sha256": "73602dca03ddcb86200c6c339d5071427748088062a1cdd9cf084d8be0b39d64",
+  "versionName": "0.15.48",
+  "versionCode": 121,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.48/muse-canvas.apk",
+  "size": 22507331,
+  "sha256": "6cb49eafab286e3bdcb6060eec86dcce8ff358909027a1d0ee6757308b1153a6",
   "changelog": [
-    "v0.15.47 检查更新/关于作者/反馈信息改小窗呈现。",
-    "检查更新/关于作者/反馈信息改小窗呈现，功能与数据不变。",
-    "三端统一 v0.15.47（安卓 versionCode 120），统一签名可直接覆盖安装，功能与数据不变。"
+    "v0.15.48 画布命名泳道 + 1-tap「按泳道一键排布」+ 画布四视图（画布 / 列表 / 网格 / 剪辑）+ 多版本时间线 + 可折叠成品小窗 + 连线 3 态。",
+    "节点批注交给 Agent 只改这一镜 + 视频升清晰度（720P–4K）+ 侧栏资产库 /assets + Agent 多会话线程 + 131 技能库 6 个场景标签 + 新中式宣纸主题双模式。",
+    "三端统一 v0.15.48（安卓 versionCode 121 / Windows v0.15.48 / 网页版 0.15.48）；统一签名可直接覆盖安装，功能与数据不变。"
   ],
   "android": {
-    "versionName": "0.15.47",
-    "versionCode": 120,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.47/muse-canvas.apk",
-    "size": 22471358,
-    "sha256": "73602dca03ddcb86200c6c339d5071427748088062a1cdd9cf084d8be0b39d64"
+    "versionName": "0.15.48",
+    "versionCode": 121,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.48/muse-canvas.apk",
+    "size": 22507331,
+    "sha256": "6cb49eafab286e3bdcb6060eec86dcce8ff358909027a1d0ee6757308b1153a6"
   },
   "windows": {
     "versionName": "0.15.48",
@@ -23,8 +23,8 @@
     "sha256": "18e08ed5ea4c1be0a9b7bf007bdcc467ebf215830a1d25a23e705ece014727de"
   },
   "web": {
-    "versionName": "0.15.47",
+    "versionName": "0.15.48",
     "url": "https://shuting-canvas.pages.dev",
-    "worker": "0.15.47-web.1"
+    "worker": "0.15.48-web.1"
   }
 }
