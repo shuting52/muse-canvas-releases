@@ -1,20 +1,20 @@
 {
-  "versionName": "0.15.46",
-  "versionCode": 119,
-  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.46/muse-canvas.apk",
+  "versionName": "0.15.47",
+  "versionCode": 120,
+  "apkUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.47/muse-canvas.apk",
   "size": 22471358,
-  "sha256": "84cfa7d2119a05dc643cb4ec97f9b0669c5bb4a720f02a7a3f2631ad00b2663e",
+  "sha256": "73602dca03ddcb86200c6c339d5071427748088062a1cdd9cf084d8be0b39d64",
   "changelog": [
-    "v0.15.46 移除登录横幅与Agent面板背景、安卓禁用自动放大、去水印解析修复。",
-    "移除登录横幅与Agent面板背景；安卓禁用页面自动放大；去水印解析修复，功能与数据不变。",
-    "三端统一 v0.15.46（安卓 versionCode 119），统一签名可直接覆盖安装，功能与数据不变。"
+    "v0.15.47 检查更新/关于作者/反馈信息改小窗呈现。",
+    "检查更新/关于作者/反馈信息改小窗呈现，功能与数据不变。",
+    "三端统一 v0.15.47（安卓 versionCode 120），统一签名可直接覆盖安装，功能与数据不变。"
   ],
   "android": {
-    "versionName": "0.15.46",
-    "versionCode": 119,
-    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.46/muse-canvas.apk",
+    "versionName": "0.15.47",
+    "versionCode": 120,
+    "downloadUrl": "https://github.com/shuting52/muse-canvas-releases/releases/download/v0.15.47/muse-canvas.apk",
     "size": 22471358,
-    "sha256": "84cfa7d2119a05dc643cb4ec97f9b0669c5bb4a720f02a7a3f2631ad00b2663e"
+    "sha256": "73602dca03ddcb86200c6c339d5071427748088062a1cdd9cf084d8be0b39d64"
   },
   "windows": {
     "versionName": "0.15.45",
